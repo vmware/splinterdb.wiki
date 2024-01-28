@@ -28,5 +28,6 @@ Our results suggest that a SplinterDB-based index could become
 a compelling alternative to B-tree indexes for supporting higher
 ingestion rates like those needed for real-time applications in
 relational databases like PostgreSQL.
+
 ----
 The full technical paper can be found here, [SplinterDB-Postgres-vFinal.pdf](https://github.com/Soft-Where-Inc/Tech-Papers/blob/main/SplinterDB-Postgres-vFinal.pdf)
