@@ -30,4 +30,4 @@ ingestion rates like those needed for real-time applications in
 relational databases like PostgreSQL.
 
 ----
-The full technical paper can be found here, [SplinterDB-Postgres-vFinal.pdf](https://github.com/Soft-Where-Inc/Tech-Papers/blob/main/SplinterDB-Postgres-vFinal.pdf)
+The full technical paper can be found here, [SplinterDB-Postgres-vFinal.pdf](SplinterDB-Postgres-vFinal.pdf)
